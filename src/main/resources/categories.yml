@@ -1,0 +1,41 @@
+gui:
+  title: "&8Categories"
+  size: 27
+  border:
+    material: GRAY_STAINED_GLASS_PANE
+    name: " "
+    slots:
+      [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]
+    fill-empty: true
+
+categories:
+  end:
+    material: END_STONE
+    name: "&eEnd"
+    lore:
+      - "&7Blocks and items from the End."
+    slot: 11
+  nether:
+    material: NETHERRACK
+    name: "&cNether"
+    lore:
+      - "&7Nether blocks and items."
+    slot: 12
+  valuables:
+    material: TOTEM_OF_UNDYING
+    name: "&6Valuables"
+    lore:
+      - "&7Rare and valuable items."
+    slot: 13
+  food:
+    material: COOKED_BEEF
+    name: "&aFood"
+    lore:
+      - "&7Food and farming."
+    slot: 14
+  shards:
+    material: AMETHYST_SHARD
+    name: "&dShards"
+    lore:
+      - "&7Crystals and shards."
+    slot: 15

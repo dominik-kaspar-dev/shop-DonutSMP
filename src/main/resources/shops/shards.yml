@@ -1,0 +1,34 @@
+gui:
+  title: "&8Shards"
+  size: 54
+  border:
+    material: GRAY_STAINED_GLASS_PANE
+    name: " "
+    slots: []
+    fill-empty: true
+
+items:
+  amethyst_shard:
+    material: AMETHYST_SHARD
+    name: "&dAmethyst Shard"
+    price: 10
+    currency: VAULT
+    slot: 10
+  prismarine_crystals:
+    material: PRISMARINE_CRYSTALS
+    name: "&bPrismarine Crystals"
+    price: 14
+    currency: VAULT
+    slot: 11
+  echo_shard:
+    material: ECHO_SHARD
+    name: "&5Echo Shard"
+    price: 35
+    currency: PLAYERPOINTS
+    slot: 12
+  quartz:
+    material: QUARTZ
+    name: "&fNether Quartz"
+    price: 5
+    currency: VAULT
+    slot: 13

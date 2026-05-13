@@ -1,0 +1,34 @@
+gui:
+  title: "&8End Shop"
+  size: 54
+  border:
+    material: GRAY_STAINED_GLASS_PANE
+    name: " "
+    slots: []
+    fill-empty: true
+
+items:
+  end_stone:
+    material: END_STONE
+    name: "&eEnd Stone"
+    price: 5
+    currency: VAULT
+    slot: 10
+  chorus_fruit:
+    material: CHORUS_FRUIT
+    name: "&dChorus Fruit"
+    price: 3
+    currency: VAULT
+    slot: 11
+  end_rod:
+    material: END_ROD
+    name: "&fEnd Rod"
+    price: 6
+    currency: VAULT
+    slot: 12
+  shulker_shell:
+    material: SHULKER_SHELL
+    name: "&fShulker Shell"
+    price: 25
+    currency: PLAYERPOINTS
+    slot: 13

@@ -1,0 +1,17 @@
+name: ShopDonutSMP
+main: com.shopdonutsmp.shop.ShopDonutSMP
+version: 1.0.0
+api-version: 1.21
+author: dominik-kaspar-dev
+softdepend:
+  - Vault
+  - PlayerPoints
+commands:
+  shop:
+    description: Opens the DonutSMP shop
+    usage: /shop [reload]
+permissions:
+  shop.use:
+    default: true
+  shop.admin:
+    default: op

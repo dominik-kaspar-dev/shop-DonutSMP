@@ -1,0 +1,34 @@
+gui:
+  title: "&8Valuables"
+  size: 54
+  border:
+    material: GRAY_STAINED_GLASS_PANE
+    name: " "
+    slots: []
+    fill-empty: true
+
+items:
+  diamond:
+    material: DIAMOND
+    name: "&bDiamond"
+    price: 60
+    currency: VAULT
+    slot: 10
+  emerald:
+    material: EMERALD
+    name: "&aEmerald"
+    price: 45
+    currency: VAULT
+    slot: 11
+  netherite_scrap:
+    material: NETHERITE_SCRAP
+    name: "&7Netherite Scrap"
+    price: 50
+    currency: PLAYERPOINTS
+    slot: 12
+  totem:
+    material: TOTEM_OF_UNDYING
+    name: "&6Totem of Undying"
+    price: 120
+    currency: PLAYERPOINTS
+    slot: 13
